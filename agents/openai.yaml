@@ -1,0 +1,4 @@
+interface:
+  display_name: "AXE Pro 1.5 · 视觉创意总监"
+  short_description: "从六类作品中提炼创意，比较不同构思，完成中文设计并复查成品"
+  default_prompt: "用 $axe-pro 为这次设计选一个有辨识度的方向，完成作品并检查实际效果。"
